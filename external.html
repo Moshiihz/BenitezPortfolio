@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>External CSS Example</title>
+    <style>
+        /* This simulates an external CSS file */
+        /* Using tag name as a selector */
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        
+        h1 {
+            background-color: orange;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        
+        /* Using class as a selector */
+        .box {
+            background-color: red;
+            height: 200px;
+            width: 300px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        
+        /* Using ID as a selector */
+        #circle {
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            background-color: yellow;
+            margin: 20px 0;
+        }
+        
+        p {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Simple example of external CSS</h1>
+    <p>External CSS would normally be in a separate .css file and linked using the &lt;link&gt; tag. This example shows what the styling would look like!</p>
+    <div class="box"></div>
+    <div id="circle"></div>
+    <p><strong>Note:</strong> The red box uses a <em>class selector</em>, and the yellow circle uses an <em>ID selector</em>.</p>
+</body>
+</html> 
